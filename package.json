@@ -1,0 +1,19 @@
+{
+  "name": "livecode",
+  "version": "1.0.0",
+  "description": "Collaborative code editor with real-time cursor sync via WebSockets",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["websocket", "collaborative", "editor", "realtime", "code"],
+  "author": "Wsh7Ash",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

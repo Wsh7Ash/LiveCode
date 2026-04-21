@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LiveCode - Collaborative Editor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="login">
+    <div class="login-box">
+      <h1>LiveCode</h1>
+      <p>Collaborative code editing in real-time</p>
+      <input type="text" id="username" placeholder="Enter your name" maxlength="20">
+      <input type="text" id="docId" placeholder="Document ID (optional)" maxlength="20">
+      <button onclick="join()">Start Coding</button>
+    </div>
+  </div>
+  
+  <div id="editor" class="hidden">
+    <div class="toolbar">
+      <h2>LiveCode</h2>
+      <div class="users" id="userList"></div>
+    </div>
+    <div class="editor-container">
+      <div id="lineNumbers">1</div>
+      <textarea id="codeArea" spellcheck="false"></textarea>
+      <div id="cursors"></div>
+    </div>
+    <div class="status">
+      <span id="status">Connected</span>
+      <span id="docInfo"></span>
+    </div>
+  </div>
+  
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+  background: #1e1e1e;
+  color: #d4d4d4;
+  min-height: 100vh;
+}
+
+#login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+}
+
+.login-box {
+  background: #1e1e1e;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+  text-align: center;
+  width: 360px;
+}
+
+.login-box h1 {
+  color: #4ec9b0;
+  margin-bottom: 8px;
+  font-size: 32px;
+}
+
+.login-box p {
+  color: #858585;
+  margin-bottom: 24px;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 12px 16px;
+  margin: 8px 0;
+  background: #252526;
+  border: 1px solid #3e3e42;
+  border-radius: 6px;
+  color: #d4d4d4;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4ec9b0;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 16px;
+  background: #4ec9b0;
+  color: #1e1e1e;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+button:hover { background: #3db89f; }
+
+.hidden { display: none !important; }
+
+#editor {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.toolbar {
+  background: #252526;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #3e3e42;
+}
+
+.toolbar h2 {
+  color: #4ec9b0;
+  font-size: 18px;
+}
+
+.users {
+  display: flex;
+  gap: 8px;
+}
+
+.user-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-size: 12px;
+  background: #3e3e42;
+}
+
+.user-color {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.editor-container {
+  flex: 1;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+#lineNumbers {
+  background: #1e1e1e;
+  padding: 16px 12px;
+  text-align: right;
+  color: #858585;
+  font-size: 14px;
+  line-height: 20px;
+  user-select: none;
+  min-width: 50px;
+  border-right: 1px solid #3e3e42;
+}
+
+#codeArea {
+  flex: 1;
+  background: #1e1e1e;
+  border: none;
+  padding: 16px;
+  color: #d4d4d4;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 20px;
+  resize: none;
+  outline: none;
+  white-space: pre;
+  overflow: auto;
+}
+
+#cursors {
+  position: absolute;
+  top: 0;
+  left: 62px;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.remote-cursor {
+  position: absolute;
+  width: 2px;
+  height: 20px;
+  transition: all 0.1s ease;
+}
+
+.remote-cursor-label {
+  position: absolute;
+  top: -20px;
+  left: 0;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 11px;
+  color: white;
+  white-space: nowrap;
+}
+
+.status {
+  background: #007acc;
+  color: white;
+  padding: 6px 20px;
+  font-size: 12px;
+  display: flex;
+  justify-content: space-between;
+}
